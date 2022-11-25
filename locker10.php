@@ -20,7 +20,7 @@ mysqli_select_db($mysqli,$mydb) or die
 
 
 
-$query = "SELECT pla_status, pla_usuario, pla_puerta_st FROM PLAZAS WHERE pla_id=3";
+$query = "SELECT pla_status, pla_usuario, pla_puerta_st FROM PLAZAS WHERE pla_id=10";
 $result = filterRecord($query);
 
 $apbis = array();

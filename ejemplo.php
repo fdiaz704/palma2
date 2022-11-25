@@ -12,6 +12,10 @@
   <script src="js/locker14.js"></script>
   <script src="js/locker11.js"></script>
   <script src="js/locker10.js"></script>
+  <script src="js/locker8.js"></script>
+  <script src="js/locker7.js"></script>
+  <script src="js/locker6.js"></script>
+  <script src="js/locker5.js"></script>
     <title>Document</title>
 </head>
 <body>
@@ -84,6 +88,14 @@
    setInterval('locker11()',10000);
    window.onload = locker10();
    setInterval('locker10()',10000);
+   window.onload = locker8();
+   setInterval('locker8()',10000);
+   window.onload = locker7();
+   setInterval('locker7()',10000);
+   window.onload = locker6();
+   setInterval('locker6()',10000);
+   window.onload = locker5();
+   setInterval('locker5()',10000);
 </script>
 </body>
 </html>
