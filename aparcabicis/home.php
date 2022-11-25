@@ -149,7 +149,8 @@ include("session.php");
               "<td>" + apbicis[i]['sc'] + "</td>" +
               "<td>" + apbicis[i]['scdisp'] + "</td>" +
               "</tr> </table>" +
-              "<a href='selected.php?apcbi=" + apbicis[i]['desc'] + "&apcid=" + apbicis[i]['id'] + "'>ver</a>");
+              "<a href='../ejemplo.php'>ver</a>");
+            // "<a href='selected.php?apcbi=" + apbicis[i]['desc'] + "&apcid=" + apbicis[i]['id'] + "'>ver</a>");
 
             marker.bindTooltip(apbicis[i]['desc'] + "<br>" + apbicis[i]['address'], {
               direction: 'bottom'
