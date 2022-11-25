@@ -34,12 +34,27 @@ include("session.php");
     }
 
     #mapid {
-      height: 650px;
+      height: 900px;
       width: 100%;
       margin-top: 0px;
       /*margin-right: 2%;*/
 
       padding: 0px;
+    }
+
+    #zoom-home-boton {
+      position: absolute;
+      top: 80px;
+      left: 11px;
+      width: 8px;
+      height: 8px;
+      padding: 14px;
+      background: url('./images/flecha-izquierda.png');
+      background-position: center;
+      background-size: contain;
+      background-color: white;
+      z-index: 10000;
+      cursor: pointer;
     }
   </style>
 </head>
@@ -61,30 +76,31 @@ include("session.php");
   // }
   ?>
 
-  <div class="icon-bar">
-    <a class="logo" href=""><img src="./images/emisalbamenu.png"></a>
-    <!-- <a class="active" href="home.php"><i class="fa fa-home"></i></a>  -->
+  <!-- <div class="icon-bar">
+    <a class="logo" href=""><img src="./images/icono bici 1.png"></a>
+    <a class="active" href="home.php"><i class="fa fa-home"></i></a>
     <a href="users.php"><i class="fa fa-bicycle"></i></a>
     <a href="registration.php"><i class="fa fa-plus"></i></a>
     <a href="toexcel.php" target="_blank"><i class="fa fa-print"></i></a>
-    <!-- <a href="print_all.php" target="_blank"><i class="fa fa-print"></i></a> -->
+    <a href="print_all.php" target="_blank"><i class="fa fa-print"></i></a>
     <a href="logout.php"><i class="fa fa-power-off" style="color:red;"></i></a>
   </div>
-
+ -->
 
 
 
   <!-- <div style='background: lightblue url("images/urbasagunt.jpg") no-repeat fixed center center; background-size: contain; width: 100vw; height: 100vh'>
 </div> -->
-  <div id="mapid"></div>
+  <div id="mapid">
+    <a href="../principal.php"><button id="zoom-home-boton"></button></a>
+
+  </div>
   <div class="vertical-center">
     <font size="+2"><b>R3smartcity</b></font>
     <font>Derechos Reservados 2022</font>
   </div>
 
   <script>
-    //HACK Lectura con ajax para cargar aparcabicis
-
     var apbicis = new Array();
 
     xmlhttp = new XMLHttpRequest();
@@ -96,7 +112,6 @@ include("session.php");
         // Convierte codigo JASON a array
         console.log(xmlhttp);
         apbicis = JSON.parse(xmlhttp.responseText);
-        //HACK Modificar para que cargue todos los aprcabicis
         var vmpIcon = L.icon({
           iconUrl: './images/icono bici.png',
           iconSize: [80, 26],

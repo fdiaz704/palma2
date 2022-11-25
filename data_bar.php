@@ -9,8 +9,8 @@ $base="qabx834";
 $conexion= new mysqli($host, $usuario, $contraseña, $base);
 if ($conexion -> connect_errno)
 {
-    die("Fallo la conexion:(".$conexion -> mysqli_connect_errno().")".$conexion-> 
-        mysqli_connect_error());
+    echo "Failed to connect to MySQL: " . $mysqli->connect_error;
+    exit();
 }
 
 $sqlQuery="SELECT pla_maintenance, id FROM PLAZAS WHERE pla_apbid = 524 ";
@@ -25,4 +25,3 @@ foreach ($result as $row) {
 mysqli_close($conexion);
 
 echo json_encode($data_1);
-?>

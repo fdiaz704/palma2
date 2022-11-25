@@ -133,25 +133,25 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                             <div class="card bg-success text-white mb-4">
                                 <div class="card-body">Estadísticas</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
-                                    <a class="small text-white stretched-link" href="#">Ver opciones</a>
+                                    <a class="small text-white stretched-link" href="#">Ver</a>
                                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-xl-3 col-md-6">
                             <div class="card bg-success text-white mb-4">
-                                <div class="card-body">Success Card</div>
+                                <div class="card-body">Usuarios</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
-                                    <a class="small text-white stretched-link" href="#">View Details</a>
+                                    <a class="small text-white stretched-link" href="#">Ver</a>
                                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-xl-3 col-md-6">
                             <div class="card bg-danger text-white mb-4">
-                                <div class="card-body">Danger Card</div>
+                                <div class="card-body">Alertas</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
-                                    <a class="small text-white stretched-link" href="#">View Details</a>
+                                    <a class="small text-white stretched-link" href="#">Ver</a>
                                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
                                 </div>
                             </div>
@@ -245,44 +245,25 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         </div>
                         <div class="col-xl-6">
                             <div class="card mb-4">
-                                <div class="card-header"><i class="fas fa-chart-bar mr-1"></i>Bar Chart Example</div>
+                                <div class="card-header"><i class="fas fa-chart-bar mr-1"></i>Actividad mensual</div>
                                 <div class="card-body"><canvas id="myBarChart" width="100%" height="40"></canvas></div>
                             </div>
                         </div>
                     </div>
                     <div class="card mb-4">
-                        <div class="card-header"><i class="fas fa-table mr-1"></i>DataTable Example</div>
+                        <div class="card-header"><i class="fas fa-table mr-1"></i>Información de hangares</div>
                         <div class="card-body">
                             <div class="table-responsive">
                                 <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
-                                    <thead>
-                                        <tr>
-                                            <th>NUMERO APARCABICIS</th>
-                                            <th>LOCKER</th>
-                                            <th>ESTADO DE OCUPACION</th>
-                                            <th>ESTADO PUERTA</th>
-                                        </tr>
-                                    </thead>
-                                    <tfoot>
-                                        <tr>
-                                            <th>NUMERO APARCABICIS</th>
-                                            <th>LOCKER</th>
-                                            <th>ESTADO DE OCUPACION</th>
-                                            <th>ESTADO PUERTA</th>
-                                        </tr>
-
-                                    </tfoot>
-                                    <tbody>
-                                        <script type="text/javascript">
-                                            $(document).ready(function() {
-                                                setInterval(
-                                                    function() {
-                                                        $('#dataTable').load('estado_loker.php');
-                                                    }, 200
-                                                );
-                                            });
-                                        </script>
-                                    </tbody>
+                                    <script type="text/javascript">
+                                        $(document).ready(function() {
+                                            setInterval(
+                                                function() {
+                                                    $('#dataTable').load('estado_loker.php');
+                                                }, 200
+                                            );
+                                        });
+                                    </script>
                                 </table>
                             </div>
                         </div>
@@ -292,11 +273,11 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
             <footer class="py-4 bg-light mt-auto">
                 <div class="container-fluid">
                     <div class="d-flex align-items-center justify-content-between small">
-                        <div class="text-muted">Copyright &copy; Your Website 2019</div>
+                        <div class="text-muted">Copyright &copy; SMAP</div>
                         <div>
-                            <a href="#">Privacy Policy</a>
+                            <!-- <a href="#">Privacy Policy</a>
                             &middot;
-                            <a href="#">Terms &amp; Conditions</a>
+                            <a href="#">Terms &amp; Conditions</a> -->
                         </div>
                     </div>
                 </div>

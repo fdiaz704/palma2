@@ -1,56 +1,60 @@
 body {
-	font-family: Verdana,sans-serif;
-	margin:0;
+  font-family: Verdana, sans-serif;
+  margin: 0;
   width: 100%;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   text-align: center;
 }
 
 form {
   display: grid;
-    border: none;
-	padding-top: 5px;
-	padding-left: 1px;
-	padding-right: 1px;
+  border: none;
+  padding-top: 5px;
+  padding-left: 1px;
+  padding-right: 1px;
 }
 
-input[type=text], input[type=password], input[type=date]{
+input[type=text],
+input[type=password],
+input[type=date] {
   display: grid;
-    width: 100%;
-    padding: 2px 2px;
-    margin: 5px 0;
-    display: inline-block;
-    /* display: grid; */
-    border: 2px solid #ccc;
-    box-sizing: border-box;
+  width: 100%;
+  padding: 2px 2px;
+  margin: 5px 0;
+  display: inline-block;
+  /* display: grid; */
+  border: 2px solid #ccc;
+  box-sizing: border-box;
 }
 
 input[type=search] {
   display: grid;
-    width: auto;
-    padding: 12px 20px;
-    margin: 8px 0;
-    display: inline;
-    border: 2px solid #ccc;
-    box-sizing: border-box;
+  width: auto;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline;
+  border: 2px solid #ccc;
+  box-sizing: border-box;
 }
 
 
 button {
-    background-color: #C4D111;
-    color: black;
-    padding: 10px 10px;
-    margin: 8px 4px;
-    border: none;
-    cursor: pointer;
-    width: auto;
-    display: inline;
+  background-color: #C4D111;
+  color: black;
+  padding: 10px 10px;
+  margin: 8px 4px;
+  border: none;
+  cursor: pointer;
+  width: auto;
+  display: inline;
 }
 
 button:hover {
-    opacity: 0.8;
+  opacity: 0.8;
 }
 
 .vertical-center {
@@ -63,18 +67,18 @@ button:hover {
 }
 
 .cancelbtn {
-    width: auto;
-    padding: 14px 20px;
-    background-color: #f44336;
+  width: auto;
+  padding: 14px 20px;
+  background-color: #f44336;
 }
 
 .imgcontainer {
-    text-align: center;
-    margin: 24px 0 12px 0;
+  text-align: center;
+  margin: 24px 0 12px 0;
 }
 
 .container {
-    padding: 16px;
+  padding: 16px;
 }
 
 .containeruno {
@@ -88,58 +92,66 @@ button:hover {
   display: grid;
   grid-template-columns: 20% auto auto auto 20%;
 }
+
 .containertres {
   padding: 16px;
   display: grid;
   align-content: center;
   grid-template-columns: 35% auto 35%;
 }
+
 .containervertical {
   align-items: baseline;
-  display:grid;
+  display: grid;
   grid-template-columns: auto;
   grid-template-rows: 10% 10% 40% 40%;
 }
 
 .icon-bar {
-    position: sticky;
-    top: 0%;
-    width: 100%;
-    background-color: #555;
-    overflow: auto;
+  position: sticky;
+  top: 0%;
+  width: 100%;
+  height: 25%;
+  background-color: #555;
+  overflow: auto;
 }
 
 .icon-bar a {
-    float: left;
-    width: 13%;
-    height: 50px;
-    text-align: center;
-    padding: 12px 0;
-    transition: all 0.3s ease;
-    color: white;
-    font-size: 36px;
+  float: left;
+  width: 13%;
+  height: 25%;
+  text-align: center;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+  color: white;
+  font-size: 36px;
 }
 
 .icon-bar a:hover {
-    background-color: #000;
+  background-color: #000;
 }
 
 .logo {
   background-color: #000;
 }
 
-table, tr, th, td {
+table,
+tr,
+th,
+td {
   border: 1px solid black;
   border-radius: 2px;
 }
 
 .active {
-    background-color: #C4D111 !important;
+  background-color: #C4D111 !important;
 }
 
 
 
-.mySlides {display:none}
+.mySlides {
+  display: none
+}
 
 /* Slideshow container */
 .slideshow-container {
@@ -149,7 +161,8 @@ table, tr, th, td {
 }
 
 /* Next & previous buttons */
-.prev, .next {
+.prev,
+.next {
   cursor: pointer;
   position: absolute;
   top: 50%;
@@ -170,8 +183,9 @@ table, tr, th, td {
 }
 
 /* On hover, add a black background color with a little bit see-through */
-.prev:hover, .next:hover {
-  background-color: rgba(0,0,0,0.8);
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
 }
 
 /* Caption text */
@@ -196,7 +210,7 @@ table, tr, th, td {
 
 /* The dots/bullets/indicators */
 .dot {
-  cursor:pointer;
+  cursor: pointer;
   height: 13px;
   width: 13px;
   margin: 0 2px;
@@ -206,7 +220,8 @@ table, tr, th, td {
   transition: background-color 0.6s ease;
 }
 
-.active, .dot:hover {
+.active,
+.dot:hover {
   background-color: #717171;
 }
 
@@ -219,33 +234,51 @@ table, tr, th, td {
 }
 
 @-webkit-keyframes fade {
-  from {opacity: .4} 
-  to {opacity: 1}
+  from {
+    opacity: .4
+  }
+
+  to {
+    opacity: 1
+  }
 }
 
 @keyframes fade {
-  from {opacity: .4} 
-  to {opacity: 1}
+  from {
+    opacity: .4
+  }
+
+  to {
+    opacity: 1
+  }
 }
 
 /* On smaller screens, decrease text size */
 @media only screen and (max-width: 300px) {
-  .prev, .next,.text {font-size: 11px}
+
+  .prev,
+  .next,
+  .text {
+    font-size: 11px
+  }
 }
 
 table {
-    border-collapse: collapse;
-    width: 100%;
+  border-collapse: collapse;
+  width: 100%;
 }
 
-th, td {
-    text-align: center;
-    padding: 8px;
+th,
+td {
+  text-align: center;
+  padding: 8px;
 }
 
-tr:nth-child(even){background-color: #f2f2f2}
+tr:nth-child(even) {
+  background-color: #f2f2f2
+}
 
 th {
-    background-color: #C4D111;
-    color: black;
+  background-color: #C4D111;
+  color: black;
 }
