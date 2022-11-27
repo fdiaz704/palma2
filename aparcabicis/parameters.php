@@ -7,7 +7,7 @@
 // Con la apertura favorable del fichero csv, se efectúa la carga del arreglo con las credenciales 
 // de acceso a la base de datos
 
-if(($fp = fopen("http://localhost/aparcabicis/parameters.csv", "r")) !== FALSE) 
+if(($fp = fopen("http://localhost/webcontrol/aparcabicis/parameters.csv", "r")) !== FALSE) 
 {
     $credentials = fgetcsv($fp);
 }
@@ -27,4 +27,3 @@ define('DB_LNG',$credentials[5]);
 define('DB_LAT',$credentials[6]);
 define('DB_REF',$credentials[7]);
 define('DB_DIAS',$credentials[8]);
-?>

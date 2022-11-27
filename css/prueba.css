@@ -1,31 +1,36 @@
-.cajon{
+.cajon {
     border: 7px #6ccfc4 double;
     height: 18em;
-    
+
 }
 
-.operativa{
+.operativa {
     border: 1px #000 solid;
     background-color: #9e2347;
-    background-image: url(../assets/img/ibici.png); 
+    background-image: url(../assets/img/ibici.png);
     background-size: contain;
     background-repeat: no-repeat;
-    
+
     height: 18em;
 }
 
 .separador {
     background-color: #9e2347;
-    background-image: url(../assets/img/iconobici.png); 
+    background-image: url(../assets/img/iconobici.png);
     background-size: contain;
     background-repeat: repeat;
     height: 2em;
     border: 2px #000 solid;
 }
 
-.pabierta{
+.pabierta {
     background-color: #dcf4e3;
 }
-.pcerrada{
+
+.pcerrada {
     background-color: #ffc8ca;
+}
+
+.puerta2 {
+    border: 2px #000 solid;
 }
