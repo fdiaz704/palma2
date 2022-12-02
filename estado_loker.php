@@ -10,16 +10,31 @@ if ($conexion->connect_errno) {
     exit();
 }
 
-$resAlumnos = $conexion->query("SELECT * FROM PLAZAS");
+$resAlumnos = $conexion->query("SELECT * FROM PLAZAS WHERE pla_apbid=524");
 
-echo "<thead><tr><th>NUMERO APARCABICIS</th><th>LOCKER</th><th>ESTADO DE OCUPACION</th><th>ESTADO PUERTA</th></tr></thead><tbody>";
+echo "<thead><tr><th class='text-center'>NUMERO APARCABICIS</th><th class='text-center'>LOCKER</th><th class='text-center'>ESTADO DE OCUPACION</th><th class='text-center'>ESTADO PUERTA</th></tr></thead><tbody>";
 
 while ($filaAlumnos = $resAlumnos->fetch_array(MYSQLI_BOTH)) {
+   if($filaAlumnos['pla_puerta_st']=="0"){
+    $puerta='Cerrada';
+   }else if($filaAlumnos['pla_puerta_st']=="1"){
+    $puerta='Abierta';
+   }
+   if($filaAlumnos['pla_status']=="0"){
+    $status="Disponible";
+    $cstatus="tdisponible";
+   }else if($filaAlumnos['pla_status']=="1"){
+    $status="Reservada";
+    $cstatus="treservada";
+   } else if($filaAlumnos['pla_status']=="2"){
+    $status="Ocupada";
+    $cstatus="tocupada";
+   }
     echo '<tr>
-            <td>' . $filaAlumnos['pla_apbid'] . '</td>
-            <td>' . $filaAlumnos['pla_id'] . '</td>
-            <td>' . $filaAlumnos['pla_status'] . '</td>
-            <td>' . $filaAlumnos['pla_puerta_st'] . '</td>
+            <td class="text-center">' . $filaAlumnos['pla_apbid'] . '</td>
+            <td class="text-center">' . $filaAlumnos['pla_id'] . '</td>
+            <td class="text-center '.$cstatus.'">' . $status . '</td>
+            <td class="text-center">' . $puerta . '</td>
             </tr>';
 }
 echo "</tbody>";

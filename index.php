@@ -52,6 +52,7 @@ if ($_POST) {
 	<title>Page Title - SB Admin</title>
 	<link href="css/styles2.css" rel="stylesheet" />
 	<link href="css/styles.css" rel="stylesheet" />
+	<link href="css/prueba.css" rel="stylesheet" />
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js" crossorigin="anonymous"></script>
 </head>
 
@@ -65,7 +66,7 @@ if ($_POST) {
 						<div class="col-lg-5">
 							<div class="card shadow-lg border-0 rounded-lg mt-5">
 								<div class="card-header">
-									<h3 class="text-center font-weight-light my-4">Hangares de Palma</h3>
+									<h3 class="text-center font-weight-light my-4"><img src="./assets/img/iportada.png" ></h3>
 								</div>
 								<div class="card-body">
 									<form method="POST" action="<?php echo $_SERVER['PHP_SELF']; ?>">
@@ -75,7 +76,7 @@ if ($_POST) {
 											<div class="custom-control custom-checkbox"><input class="custom-control-input" id="rememberPasswordCheck" type="checkbox" /><label class="custom-control-label" for="rememberPasswordCheck">Remember password</label></div>
 										</div> -->
 										<div class="form-group d-flex align-items-center justify-content-between mt-4 mb-0"><a class="small" href="password.html">¿Olvidó su contraseña?</a>
-											<button type="submit" class="btn btn-primary">Login</button>
+											<button type="submit" class="btn btn-primary botonlogin">Login</button>
 										</div>
 									</form>
 								</div>

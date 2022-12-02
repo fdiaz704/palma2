@@ -23,6 +23,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
     <meta name="author" content="" />
     <title>Sistema Web</title>
     <link href="css/styles.css" rel="stylesheet" />
+    <link href="css/prueba.css" rel="stylesheet" />
     <link href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css" rel="stylesheet" crossorigin="anonymous" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js" crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
@@ -115,14 +116,14 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
         <div id="layoutSidenav_content">
             <main>
                 <div class="container-fluid">
-                    <h1 class="mt-4">Dashboard</h1>
+                    <h1 class="mt-1"><img src="./assets/img/iportada.png" alt="" srcset=""></h1>
                     <ol class="breadcrumb mb-4">
                         <li class="breadcrumb-item active"></li>
                     </ol>
                     <div class="row">
                         <div class="col-xl-3 col-md-6">
-                            <div class="card bg-primary text-white mb-4">
-                                <div class="card-body">Posición geográfica de los Hangares</div>
+                            <div class="card card1 text-white mb-4">
+                                <div class="card-body">Localización de los Hangares</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
                                     <a class="small text-white stretched-link" href="./aparcabicis/home.php">Ver mapa</a>
                                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
@@ -130,7 +131,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                             </div>
                         </div>
                         <div class="col-xl-3 col-md-6">
-                            <div class="card bg-success text-white mb-4">
+                            <div class="card card2 text-white mb-4">
                                 <div class="card-body">Estadísticas</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
                                     <a class="small text-white stretched-link" href="#">Ver</a>
@@ -139,7 +140,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                             </div>
                         </div>
                         <div class="col-xl-3 col-md-6">
-                            <div class="card bg-success text-white mb-4">
+                            <div class="card card3 text-white mb-4">
                                 <div class="card-body">Usuarios</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
                                     <a class="small text-white stretched-link" href="#">Ver</a>
@@ -148,7 +149,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                             </div>
                         </div>
                         <div class="col-xl-3 col-md-6">
-                            <div class="card bg-danger text-white mb-4">
+                            <div class="card card4 text-white mb-4">
                                 <div class="card-body">Alertas</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
                                     <a class="small text-white stretched-link" href="#">Ver</a>
@@ -187,16 +188,17 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                                                         datasets: [{
                                                             label: "Grados",
                                                             lineTension: 0.3,
-                                                            backgroundColor: "rgba(2,117,216,0.2)",
-                                                            borderColor: "rgba(2,117,216,1)",
+                                                            backgroundColor: "rgba(152,37,76,0.2)",
+                                                            borderColor: "rgba(152,37,76,1)",
                                                             pointRadius: 5,
-                                                            pointBackgroundColor: "rgba(2,117,216,1)",
-                                                            pointBorderColor: "rgba(255,255,255,0.8)",
+                                                            pointBackgroundColor: "rgba(152,37,76,1)",
+                                                            pointBorderColor: "rgba(152,37,76,0.8)",
                                                             pointHoverRadius: 5,
-                                                            pointHoverBackgroundColor: "rgba(2,117,216,1)",
+                                                            pointHoverBackgroundColor: "rgba(152,37,76,1)",
                                                             pointHitRadius: 50,
                                                             pointBorderWidth: 2,
                                                             data: temp,
+                                                            
                                                         }],
                                                         options: {
                                                             scales: {
