@@ -34,3 +34,33 @@
 .puerta2 {
     border: 2px #000 solid;
 }
+.botonlogin {
+    background-color: #98254c;
+    color: #fff;
+}
+.botonlogin :hover {
+    background: #dcf4e3;
+
+}
+.card1{
+    background-color: #0A8FB0;
+}
+.card2{
+    background-color: #D96B52;
+}
+.card3{
+    background-color: #92C46A;
+}
+.card4{
+    background-color: #B71919;
+}
+
+.tdisponible{
+    background-color: rgb(109, 179, 45,0.2);
+}
+.tocupada {
+    background-color:  rgb(152, 37, 76,0.2);
+}
+.treservada{
+    background-color:  rgb(243, 181, 107,0.2);
+}
