@@ -37,15 +37,25 @@ function lockers() {
                         document.getElementById('uPuerta2').textContent = usuario2;
                     }
 
-                    if (puerta2 == "0") {
-                        $("#puerta2").removeClass("pabierta");
-                        $("#puerta2").addClass("pcerrada");
-                    } else if (puerta2 == "1") {
-                        $("#puerta2").removeClass("pcerrada");
-                        $("#puerta2").addClass("pabierta");
+                    if (status2 == "0") {
+                        if($("#ePuerta2").hasClass("pcerrada")){
+                           // alert("Hola");
+                            $("#ePuerta2").removeClass("pcerrada");
+                            $("#ePuerta2").addClass("pabierta");
+                        }else if($("#ePuerta2").hasClass("pabierta")){
+                            
+                            $("#ePuerta2").removeClass("pabierta");
+                            $("#ePuerta2").addClass("pcerrada");
+                        }
+                        $("#ePuerta2").removeClass("pabierta");
+                        $("#ePuerta2").addClass("pcerrada");
+                    } else if (status2 == "1") {
+                        $("#ePuerta2").removeClass("pcerrada");
+                        $("#ePuerta2").addClass("pabierta");
                     } else {
-                        $("#puerta2").removeClass("pabierta");
-                        $("#puerta2").removeClass("pcerrada");
+                        $("#ePuerta2").removeClass("pabierta");
+                        $("#ePuerta2").removeClass("pcerrada");
+                        $("#ePuerta2").addClass("preservada");
                     }
                 } else if (i == 2) {
                     let status3 = locks[i]['status'];
@@ -73,15 +83,15 @@ function lockers() {
                         document.getElementById('uPuerta3').textContent = usuario3;
                     }
 
-                    if (puerta3 == "0") {
-                        $("#puerta3").removeClass("pabierta");
-                        $("#puerta3").addClass("pcerrada");
-                    } else if (puerta3 == "1") {
-                        $("#puerta3").removeClass("pcerrada");
-                        $("#puerta3").addClass("pabierta");
+                    if (status3 == "0") {
+                        $("#ePuerta3").removeClass("pabierta");
+                        $("#ePuerta3").addClass("pcerrada");
+                    } else if (status3 == "1") {
+                        $("#ePuerta3").removeClass("pcerrada");
+                        $("#ePuerta3").addClass("pabierta");
                     } else {
-                        $("#puerta3").removeClass("pabierta");
-                        $("#puerta3").removeClass("pcerrada");
+                        $("#ePuerta3").removeClass("pabierta");
+                        $("#ePuerta3").removeClass("pcerrada");
                     }
                 } else if (i == 3) {
                     let status4 = locks[i]['status'];
@@ -109,15 +119,15 @@ function lockers() {
                         document.getElementById('uPuerta4').textContent = usuario4;
                     }
 
-                    if (puerta4 == "0") {
-                        $("#puerta4").removeClass("pabierta");
-                        $("#puerta4").addClass("pcerrada");
-                    } else if (puerta4 == "1") {
-                        $("#puerta4").removeClass("pcerrada");
-                        $("#puerta4").addClass("pabierta");
+                    if (status4 == "0") {
+                        $("#ePuerta4").removeClass("pabierta");
+                        $("#ePuerta4").addClass("pcerrada");
+                    } else if (status4 == "1") {
+                        $("#ePuerta4").removeClass("pcerrada");
+                        $("#ePuerta4").addClass("pabierta");
                     } else {
-                        $("#puerta4").removeClass("pabierta");
-                        $("#puerta4").removeClass("pcerrada");
+                        $("#ePuerta4").removeClass("pabierta");
+                        $("#ePuerta4").removeClass("pcerrada");
                     }
                 } else if (i == 4) {
                     let status5 = locks[i]['status'];
@@ -145,15 +155,15 @@ function lockers() {
                         document.getElementById('uPuerta5').textContent = usuario5;
                     }
 
-                    if (puerta5 == "0") {
-                        $("#puerta5").removeClass("pabierta");
-                        $("#puerta5").addClass("pcerrada");
-                    } else if (puerta5 == "1") {
-                        $("#puerta5").removeClass("pcerrada");
-                        $("#puerta5").addClass("pabierta");
+                    if (status5 == "0") {
+                        $("#ePuerta5").removeClass("pabierta");
+                        $("#ePuerta5").addClass("pcerrada");
+                    } else if (status5 == "1") {
+                        $("#ePuerta5").removeClass("pcerrada");
+                        $("#ePuerta5").addClass("pabierta");
                     } else {
-                        $("#puerta5").removeClass("pabierta");
-                        $("#puerta5").removeClass("pcerrada");
+                        $("#ePuerta5").removeClass("pabierta");
+                        $("#ePuerta5").removeClass("pcerrada");
                     }
                 } else if (i == 5) {
                     let status6 = locks[i]['status'];
@@ -181,15 +191,15 @@ function lockers() {
                         document.getElementById('uPuerta6').textContent = usuario6;
                     }
 
-                    if (puerta6 == "0") {
-                        $("#puerta6").removeClass("pabierta");
-                        $("#puerta6").addClass("pcerrada");
-                    } else if (puerta6 == "1") {
-                        $("#puerta6").removeClass("pcerrada");
-                        $("#puerta6").addClass("pabierta");
+                    if (status6 == "0") {
+                        $("#ePuerta6").removeClass("pabierta");
+                        $("#ePuerta6").addClass("pcerrada");
+                    } else if (status6 == "1") {
+                        $("#ePuerta6").removeClass("pcerrada");
+                        $("#ePuerta6").addClass("pabierta");
                     } else {
-                        $("#puerta6").removeClass("pabierta");
-                        $("#puerta6").removeClass("pcerrada");
+                        $("#ePuerta6").removeClass("pabierta");
+                        $("#ePuerta6").removeClass("pcerrada");
                     }
                 } else if (i == 6) {
                     let status7 = locks[i]['status'];
@@ -217,15 +227,15 @@ function lockers() {
                         document.getElementById('uPuerta7').textContent = usuario7;
                     }
 
-                    if (puerta7 == "0") {
-                        $("#puerta7").removeClass("pabierta");
-                        $("#puerta7").addClass("pcerrada");
-                    } else if (puerta7 == "1") {
-                        $("#puerta7").removeClass("pcerrada");
-                        $("#puerta7").addClass("pabierta");
+                    if (status7 == "0") {
+                        $("#ePuerta7").removeClass("pabierta");
+                        $("#ePuerta7").addClass("pcerrada");
+                    } else if (status7 == "1") {
+                        $("#ePuerta7").removeClass("pcerrada");
+                        $("#ePuerta7").addClass("pabierta");
                     } else {
-                        $("#puerta7").removeClass("pabierta");
-                        $("#puerta7").removeClass("pcerrada");
+                        $("#ePuerta7").removeClass("pabierta");
+                        $("#ePuerta7").removeClass("pcerrada");
                     }
                 } else if (i == 7) {
                     let status8 = locks[i]['status'];
@@ -253,15 +263,15 @@ function lockers() {
                         document.getElementById('uPuerta8').textContent = usuario8;
                     }
 
-                    if (puerta8 == "0") {
-                        $("#puerta8").removeClass("pabierta");
-                        $("#puerta8").addClass("pcerrada");
-                    } else if (puerta8 == "1") {
-                        $("#puerta8").removeClass("pcerrada");
-                        $("#puerta8").addClass("pabierta");
+                    if (status8 == "0") {
+                        $("#ePuerta8").removeClass("pabierta");
+                        $("#ePuerta8").addClass("pcerrada");
+                    } else if (status8 == "1") {
+                        $("#ePuerta8").removeClass("pcerrada");
+                        $("#ePuerta8").addClass("pabierta");
                     } else {
-                        $("#puerta8").removeClass("pabierta");
-                        $("#puerta8").removeClass("pcerrada");
+                        $("#ePuerta8").removeClass("pabierta");
+                        $("#ePuerta8").removeClass("pcerrada");
                     }
                 } else if (i == 8) {
                     let status9 = locks[i]['status'];
@@ -289,15 +299,15 @@ function lockers() {
                         document.getElementById('uPuerta9').textContent = usuario9;
                     }
 
-                    if (puerta9 == "0") {
-                        $("#puerta9").removeClass("pabierta");
-                        $("#puerta9").addClass("pcerrada");
-                    } else if (puerta9 == "1") {
-                        $("#puerta9").removeClass("pcerrada");
-                        $("#puerta9").addClass("pabierta");
+                    if (status9 == "0") {
+                        $("#ePuerta9").removeClass("pabierta");
+                        $("#ePuerta9").addClass("pcerrada");
+                    } else if (status9 == "1") {
+                        $("#ePuerta9").removeClass("pcerrada");
+                        $("#ePuerta9").addClass("pabierta");
                     } else {
-                        $("#puerta9").removeClass("pabierta");
-                        $("#puerta9").removeClass("pcerrada");
+                        $("#ePuerta9").removeClass("pabierta");
+                        $("#ePuerta9").removeClass("pcerrada");
                     }
                 }
 
