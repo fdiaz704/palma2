@@ -10,27 +10,27 @@
     background-image: url(../assets/img/ibici.png);
     background-size: contain;
     background-repeat: no-repeat;
-
-    height: 18em;
+    border: orange, solid, 5px;
+    height: 38em;
 }
 
 .separador {
-    background-color: #9e2347;
-    background-image: url(../assets/img/iconobici.png);
-    background-size: contain;
-    background-repeat: repeat;
+    background-color: #c0c0c0;
     height: 2em;
-    border: 2px #000 solid;
-}
-
-.pabierta {
-    background-color: #dcf4e3;
+    
 }
 
 .pcerrada {
-    background-color: #ffc8ca;
+    background-color: #6db32d;
 }
 
+.pabierta {
+    background-color: #b71919;
+    color:#fff;
+}
+.preservada{
+    background-color: #f3b56b;
+}
 .puerta2 {
     border: 2px #000 solid;
 }
