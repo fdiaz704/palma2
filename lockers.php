@@ -17,7 +17,7 @@ $mysqli = new mysqli ($host, $dbusername, $dbpassword, $mydb);
 
 
 
-$query = "SELECT pla_status, pla_usuario, pla_puerta_st FROM PLAZAS WHERE pla_apbid=524";
+$query = "SELECT pla_status, pla_usuario, pla_puerta_st FROM PLAZAS WHERE pla_apbid=71";
 $result = filterRecord($query, $mysqli);
 
 

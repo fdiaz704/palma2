@@ -27,7 +27,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
     <link href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css" rel="stylesheet" crossorigin="anonymous" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js" crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
-    <script src="js/lockers.js"></script>
+    <script src="js/lockers71.js"></script>
 </head>
 
 <body class="sb-nav-fixed">
@@ -72,7 +72,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                                 <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
                             </a>
                             <div class="collapse" id="collapseLayouts" aria-labelledby="headingOne" data-parent="#sidenavAccordion">
-                                <nav class="sb-sidenav-menu-nested nav"><a class="nav-link" href="aparcabicis1.php">Sas Arenes</a><a class="nav-link" href="aparcabicis1.php">Sas Puerto</a><a class="nav-link" href="aparcabicis1.php">Sas drassanes</a></nav>
+                            <nav class="sb-sidenav-menu-nested nav"><a class="nav-link" href="aparcabicis1.php">Hangar 1</a><a class="nav-link" href="aparcabicis2.php">Hangar 2</a><a class="nav-link" href="aparcabicis3.php">Hangar 3</a><a class="nav-link" href="aparcabicis4.php">Hangar 4</a><a class="nav-link" href="aparcabicis5.php">Hangar 5</a><a class="nav-link" href="aparcabicis6.php">Hangar 6</a></nav>
                             </div>
                             <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseLayouts2" aria-expanded="false" aria-controls="collapseLayouts">
                                 <div class="sb-nav-link-icon"><i class="fas fa-user fa-fw"></i></div>
@@ -129,56 +129,122 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                 <div class="col-sm-2 operativa"></div>
                 <div class="col-sm-9">
                 <div class="row text-center">
-                    <div class="col-sm-3 p-3 cajon " id="puerta2">
-                        <h2 class="mt-3">Locker 2</h2>
-                        <div id="uPuerta2" class="mt-3">Usuario</div>
-                        <div id="ePuerta2" class="mt-3 pabierta">Libre</div>
+                    <div class="col-sm-3 p-3 cajon " id="puerta1">
+                        <h2 class="mt-3">Locker 1</h2>
+                        <div id="uPuerta1" class="mt-3">Usuario</div>
+                        <div id="ePuerta1" class="mt-3 pabierta">Libre</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
 
                     </div>
-                    <div id="puerta3" class="col-sm-3 p-3 cajon ">
+                    <div id="puerta2" class="col-sm-3 p-3 cajon ">
+                        <h2 class="mt-3">Locker 2</h2>
+                        <div id="uPuerta2" class="mt-3">Usuario</div>
+                        <div id="ePuerta2" class="mt-3 pabierta">Reservado</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col-sm-3 p-3 cajon " id="puerta3">
                         <h2 class="mt-3">Locker 3</h2>
                         <div id="uPuerta3" class="mt-3">Usuario</div>
-                        <div id="ePuerta3" class="mt-3 pabierta">Reservado</div>
+                        <div id="ePuerta3" class="mt-3 pabierta">Ocupado</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
                     </div>
                     <div class="col-sm-3 p-3 cajon " id="puerta4">
                         <h2 class="mt-3">Locker 4</h2>
                         <div id="uPuerta4" class="mt-3">Usuario</div>
-                        <div id="ePuerta4" class="mt-3 pabierta">Ocupado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
-                    </div>
-                    <div class="col-sm-3 p-3 cajon " id="puerta5">
-                        <h2 class="mt-3">Locker 5</h2>
-                        <div id="uPuerta5" class="mt-3">Usuario</div>
-                        <div id="ePuerta5" class="mt-3 pabierta">Libre</div>
+                        <div id="ePuerta4" class="mt-3 pabierta">Libre</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
                     </div>
                     <div class="col-sm-12 separador"></div>
                 </div>
                   <div class="row text-center">
-                    <div class="col *-* p-3 cajon  " id="puerta6">
+                    <div class="col *-* p-3 cajon  " id="puerta5">
+                        <h2 class="mt-3">Locker 5</h2>
+                        <div id="uPuerta5" class="mt-3">Usuario</div>
+                        <div id="ePuerta5" class="mt-3 pabierta">Reservado</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col *-* p-3 cajon " id="puerta6">
                         <h2 class="mt-3">Locker 6</h2>
                         <div id="uPuerta6" class="mt-3">Usuario</div>
-                        <div id="ePuerta6" class="mt-3 pabierta">Reservado</div>
+                        <div id="ePuerta6" class="mt-3 pabierta">Ocupado</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta7">
                         <h2 class="mt-3">Locker 7</h2>
                         <div id="uPuerta7" class="mt-3">Usuario</div>
-                        <div id="ePuerta7" class="mt-3 pabierta">Ocupado</div>
+                        <div id="ePuerta7" class="mt-3 pabierta">Libre</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta8">
                         <h2 class="mt-3">Locker 8</h2>
-                        <div id="uPuerta8" class="mt-3">Usuario</div>
+                        <div id="uPuerta8" class="mt-3 ">Usuario</div>
                         <div id="ePuerta8" class="mt-3 pabierta">Libre</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+
                     </div>
-                    <div class="col *-* p-3 cajon " id="puerta9">
+                    <script>
+                    window.onload = lockers();
+                    setInterval('lockers()', 60000);
+                    </script>
+                  </div>
+                </div>
+        </div>
+        <div></br></div>
+        <div class="row container mx-auto">
+                <div class="col-sm-2 operativa"></div>
+                <div class="col-sm-9">
+                <div class="row text-center">
+                    <div class="col-sm-3 p-3 cajon " id="puerta9">
                         <h2 class="mt-3">Locker 9</h2>
-                        <div id="uPuerta9" class="mt-3 "></div>
-                        <div id="ePuerta9" class="mt-3 pabierta"></div>
+                        <div id="uPuerta9" class="mt-3">Usuario</div>
+                        <div id="ePuerta9" class="mt-3 pabierta">Libre</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+
+                    </div>
+                    <div id="puerta10" class="col-sm-3 p-3 cajon ">
+                        <h2 class="mt-3">Locker 10</h2>
+                        <div id="uPuerta10" class="mt-3">Usuario</div>
+                        <div id="ePuerta10" class="mt-3 pabierta">Reservado</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col-sm-3 p-3 cajon " id="puerta11">
+                        <h2 class="mt-3">Locker 11</h2>
+                        <div id="uPuerta11" class="mt-3">Usuario</div>
+                        <div id="ePuerta11" class="mt-3 pabierta">Ocupado</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col-sm-3 p-3 cajon " id="puerta12">
+                        <h2 class="mt-3">Locker 12</h2>
+                        <div id="uPuerta12" class="mt-3">Usuario</div>
+                        <div id="ePuerta12" class="mt-3 pabierta">Libre</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col-sm-12 separador"></div>
+                </div>
+                  <div class="row text-center">
+                    <div class="col *-* p-3 cajon  " id="puerta13">
+                        <h2 class="mt-3">Locker 13</h2>
+                        <div id="uPuerta13" class="mt-3">Usuario</div>
+                        <div id="ePuerta13" class="mt-3 pabierta">Reservado</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col *-* p-3 cajon " id="puerta14">
+                        <h2 class="mt-3">Locker 14</h2>
+                        <div id="uPuerta14" class="mt-3">Usuario</div>
+                        <div id="ePuerta14" class="mt-3 pabierta">Ocupado</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col *-* p-3 cajon " id="puerta15">
+                        <h2 class="mt-3">Locker 15</h2>
+                        <div id="uPuerta15" class="mt-3">Usuario</div>
+                        <div id="ePuerta15" class="mt-3 pabierta">Libre</div>
+                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                    </div>
+                    <div class="col *-* p-3 cajon " id="puerta16">
+                        <h2 class="mt-3">Locker 16</h2>
+                        
+                        <div id="uPuerta16" class="mt-3 ">Usuario</div>
+                        <div id="ePuerta16" class="mt-3 pabierta">Libre</div>
                         <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
 
                     </div>
