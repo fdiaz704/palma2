@@ -7,7 +7,7 @@
 // Con la apertura favorable del fichero csv, se efectúa la carga del arreglo con las credenciales 
 // de acceso a la base de datos
 
-if(($fp = fopen("http://localhost/webcontrol/aparcabicis/parameters.csv", "r")) !== FALSE) 
+if(($fp = fopen("http://palma.r3smartcityvmp.com/webcontrol/aparcabicis/parameters.csv", "r")) !== FALSE) 
 {
     $credentials = fgetcsv($fp);
 }

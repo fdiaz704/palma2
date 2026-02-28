@@ -1,16 +1,16 @@
 <?php
-$host = "albacete.r3smartcityvmp.com:3306";
-$usuario = "albacete";
-$contraseña = "H#08rpi9";
-$base = "qabx834";
+$host = "localhost";
+$usuario = "palma";
+$contrasena = "usrpalmabd99";
+$base = "palma";
 
-$conexion = new mysqli($host, $usuario, $contraseña, $base);
+$conexion = new mysqli($host, $usuario, $contrasena, $base);
 if ($conexion->connect_errno) {
     echo "Failed to connect to MySQL: " . $mysqli->connect_error;
     exit();
 }
 
-$resAlumnos = $conexion->query("SELECT * FROM PLAZAS WHERE pla_apbid=524");
+$resAlumnos = $conexion->query("SELECT * FROM PLAZAS");
 
 echo "<thead><tr><th class='text-center'>NUMERO APARCABICIS</th><th class='text-center'>LOCKER</th><th class='text-center'>ESTADO DE OCUPACION</th><th class='text-center'>ESTADO PUERTA</th></tr></thead><tbody>";
 

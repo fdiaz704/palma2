@@ -27,10 +27,79 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
     <link href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css" rel="stylesheet" crossorigin="anonymous" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js" crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    
+    <meta charset="UTF-8">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const map = L.map('map').setView([39.5696, 2.6502], 14);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+
+        function getBikeIcon(lockersDisponibles) {
+            let iconUrl;
+            if (lockersDisponibles === 10) {
+                iconUrl = './assets/img/bike-icon0.png';
+            } else if (lockersDisponibles >= 7) {
+                iconUrl = './assets/img/bike-icon25.png';
+            } else if (lockersDisponibles >= 4) {
+                iconUrl = './assets/img/bike-icon50.png';
+            } else if (lockersDisponibles >= 1) {
+                iconUrl = './assets/img/bike-icon75.png';
+            } else {
+                iconUrl = './assets/img/bike-icon.png';
+            }
+            return L.icon({
+                iconUrl: iconUrl,
+                iconSize: [48, 48],
+                iconAnchor: [24, 48],
+                popupAnchor: [0, -48]
+            });
+        }
+
+        fetch('./obtener_lockers_disponibles.php')
+            .then(response => response.json())
+            .then(data => {
+                data.forEach(locker => {
+                    const position = [parseFloat(locker.latitud), parseFloat(locker.longitud)];
+                    const icon = getBikeIcon(locker.lockers_disponibles);
+                    const marker = L.marker(position, { icon: icon }).addTo(map);
+                    const popupContent = `<div>
+                        <h2>${locker.descripcion}</h2>
+                        <p><strong>Lockers Disponibles:</strong> ${locker.lockers_disponibles}</p>
+                    </div>`;
+                    marker.bindPopup(popupContent);
+                });
+            })
+            .catch(error => console.error('Error al obtener datos de lockers:', error));
+    });
+    </script>
+    <style>
+        #map {
+            width: 100%;
+            height: 90%;
+            z-index: 0; 
+        }
+        footer {
+            background-color: #b01c2e;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+
 </head>
 
 <body class="sb-nav-fixed">
-    <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
+    <?php include('menu.php'); ?>
+  <!--  <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
         <a class="navbar-brand" href="principal.php">WEB DE CONTROL</a><button class="btn btn-link btn-sm order-1 order-lg-0" id="sidebarToggle" href="#"><i class="fas fa-bars"></i></button><!-- Navbar Search-->
         <!--<form class="d-none d-md-inline-block form-inline ml-auto mr-0 mr-md-3 my-2 my-md-0">
                 <div class="input-group">
@@ -41,7 +110,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                 </div>
 			</form>-->
         <!-- Navbar-->
-        <ul class="navbar-nav ml-auto mr-0 mr-md-3 my-2 my-md-0">
+       <!-- <ul class="navbar-nav ml-auto mr-0 mr-md-3 my-2 my-md-0">
             <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle" id="userDropdown" href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><?php echo $nombre; ?><i class="fas fa-user fa-fw"></i></a>
                 <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdown">
@@ -117,11 +186,11 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         </a>
                     </div>
                 </div>
-                <!-- <div class="sb-sidenav-footer">
+                <div class="sb-sidenav-footer">
                     <div class="small">Logged in as:</div>
                     Start Bootstrap
-                </div> -->
-            </nav>
+                </div> 
+            </nav>-->
         </div>
         <div id="layoutSidenav_content">
             <main>
@@ -160,7 +229,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         </div>
                         <div class="col-xl-3 col-md-6">
                             <div class="card card4 text-white mb-4">
-                                <div class="card-body">Alertas</div>
+                                <div class="card-body">Avisos</div>
                                 <div class="card-footer d-flex align-items-center justify-content-between">
                                     <a class="small text-white stretched-link" href="#">Ver</a>
                                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
@@ -263,22 +332,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         </div>
                     </div>
                     <div class="card mb-4">
-                        <div class="card-header"><i class="fas fa-table mr-1"></i>Información de hangares</div>
-                        <div class="card-body">
-                            <div class="table-responsive">
-                                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
-                                    <script type="text/javascript">
-                                        $(document).ready(function() {
-                                            setInterval(
-                                                function() {
-                                                    $('#dataTable').load('estado_loker.php');
-                                                }, 200
-                                            );
-                                        });
-                                    </script>
-                                </table>
-                            </div>
-                        </div>
+                    <div id="map"></div>
                     </div>
                 </div>
             </main>

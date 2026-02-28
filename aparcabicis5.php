@@ -28,10 +28,12 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js" crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
     <script src="js/lockers75.js"></script>
+    <script src="js/aperturas5.js"></script>
 </head>
 
 <body class="sb-nav-fixed">
-    <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
+
+    <!--<nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
         <a class="navbar-brand" href="principal.php">WEB DE CONTROL</a><button class="btn btn-link btn-sm order-1 order-lg-0" id="sidebarToggle" href="#"><i class="fas fa-bars"></i></button><!-- Navbar Search-->
         <!--<form class="d-none d-md-inline-block form-inline ml-auto mr-0 mr-md-3 my-2 my-md-0">
                 <div class="input-group">
@@ -42,7 +44,7 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                 </div>
 			</form>-->
         <!-- Navbar-->
-        <ul class="navbar-nav ml-auto mr-0 mr-md-3 my-2 my-md-0">
+       <!-- <ul class="navbar-nav ml-auto mr-0 mr-md-3 my-2 my-md-0">
             <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle" id="userDropdown" href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><?php echo $nombre; ?><i class="fas fa-user fa-fw"></i></a>
                 <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdown">
@@ -117,42 +119,52 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         </a>
                     </div>
                 </div>
-                <!-- <div class="sb-sidenav-footer">
+                 <div class="sb-sidenav-footer">
                     <div class="small">Logged in as:</div>
                     Start Bootstrap
-                </div> -->
-            </nav>
+                </div> 
+            </nav>-->
+            <?php include('menu.php'); ?>
         </div>
+
+        
         <div id="layoutSidenav_content">
-        <h1 class="text-center"><img src="./assets/img/rotuloStatus1.png" alt=""></h1>
+        <h1 class="text-center"><img src="./assets/img/rotuloStatus5.png" alt=""></h1>
         <div class="row container mx-auto">
-                <div class="col-sm-2 operativa"></div>
+        <div class="col-sm-2 operativa"></div>
                 <div class="col-sm-9">
                 <div class="row text-center">
                     <div class="col-sm-3 p-3 cajon " id="puerta1">
                         <h2 class="mt-3">Locker 1</h2>
                         <div id="uPuerta1" class="mt-3">Usuario</div>
                         <div id="ePuerta1" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
-
+                        <div><button onclick="apertura1()" type="button"   class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza1()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo1()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div id="puerta2" class="col-sm-3 p-3 cajon ">
                         <h2 class="mt-3">Locker 2</h2>
                         <div id="uPuerta2" class="mt-3">Usuario</div>
                         <div id="ePuerta2" class="mt-3 pabierta">Reservado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura2()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza2()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo2()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col-sm-3 p-3 cajon " id="puerta3">
                         <h2 class="mt-3">Locker 3</h2>
                         <div id="uPuerta3" class="mt-3">Usuario</div>
                         <div id="ePuerta3" class="mt-3 pabierta">Ocupado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura3()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza3()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo3()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col-sm-3 p-3 cajon " id="puerta4">
                         <h2 class="mt-3">Locker 4</h2>
                         <div id="uPuerta4" class="mt-3">Usuario</div>
                         <div id="ePuerta4" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura4()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza4()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo4()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col-sm-12 separador"></div>
                 </div>
@@ -161,30 +173,42 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         <h2 class="mt-3">Locker 5</h2>
                         <div id="uPuerta5" class="mt-3">Usuario</div>
                         <div id="ePuerta5" class="mt-3 pabierta">Reservado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura5()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza5()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo5()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta6">
                         <h2 class="mt-3">Locker 6</h2>
                         <div id="uPuerta6" class="mt-3">Usuario</div>
                         <div id="ePuerta6" class="mt-3 pabierta">Ocupado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura6()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza6()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo6()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta7">
                         <h2 class="mt-3">Locker 7</h2>
                         <div id="uPuerta7" class="mt-3">Usuario</div>
                         <div id="ePuerta7" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura7()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza7()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo7()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta8">
                         <h2 class="mt-3">Locker 8</h2>
                         <div id="uPuerta8" class="mt-3 ">Usuario</div>
                         <div id="ePuerta8" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura8()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza8()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo8()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
 
                     </div>
                     <script>
                     window.onload = lockers();
                     setInterval('lockers()', 60000);
+
+
+                    
+
                     </script>
                   </div>
                 </div>
@@ -198,26 +222,33 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         <h2 class="mt-3">Locker 9</h2>
                         <div id="uPuerta9" class="mt-3">Usuario</div>
                         <div id="ePuerta9" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
-
+                        <div><button type="button" onclick="apertura9()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza9()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo9()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div id="puerta10" class="col-sm-3 p-3 cajon ">
                         <h2 class="mt-3">Locker 10</h2>
                         <div id="uPuerta10" class="mt-3">Usuario</div>
                         <div id="ePuerta10" class="mt-3 pabierta">Reservado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura10()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza10()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo10()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col-sm-3 p-3 cajon " id="puerta11">
                         <h2 class="mt-3">Locker 11</h2>
                         <div id="uPuerta11" class="mt-3">Usuario</div>
                         <div id="ePuerta11" class="mt-3 pabierta">Ocupado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura11()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza11()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo11()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col-sm-3 p-3 cajon " id="puerta12">
                         <h2 class="mt-3">Locker 12</h2>
                         <div id="uPuerta12" class="mt-3">Usuario</div>
                         <div id="ePuerta12" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura12()"  class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza12()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo12()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col-sm-12 separador"></div>
                 </div>
@@ -226,26 +257,34 @@ $tipo_usuario = $_SESSION['tipo_usuario'];
                         <h2 class="mt-3">Locker 13</h2>
                         <div id="uPuerta13" class="mt-3">Usuario</div>
                         <div id="ePuerta13" class="mt-3 pabierta">Reservado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura13()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza13()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo13()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta14">
                         <h2 class="mt-3">Locker 14</h2>
                         <div id="uPuerta14" class="mt-3">Usuario</div>
                         <div id="ePuerta14" class="mt-3 pabierta">Ocupado</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura14()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza14()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo14()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta15">
                         <h2 class="mt-3">Locker 15</h2>
                         <div id="uPuerta15" class="mt-3">Usuario</div>
                         <div id="ePuerta15" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura15()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza15()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo15()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
                     </div>
                     <div class="col *-* p-3 cajon " id="puerta16">
                         <h2 class="mt-3">Locker 16</h2>
                         
                         <div id="uPuerta16" class="mt-3 ">Usuario</div>
                         <div id="ePuerta16" class="mt-3 pabierta">Libre</div>
-                        <div><button type="button" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button type="button" onclick="apertura16()" class="btn btn-warning mt-3">Abrir puerta</button></div>
+                        <div><button onclick="if (!confirm('Si realiza esta acción el usuario ya no podrá abrir el locker')) { return; } finaliza16()" type="button"   class="btn btn-success mt-3">Fin Sesión</button></div>
+                        <div><button onclick="if (!confirm('Esta reservando este espacio como administrador')) { return; } bloqueo16()" type="button"   class="btn btn-info mt-3">Bloquear Locker</button></div>
 
                     </div>
                     <script>

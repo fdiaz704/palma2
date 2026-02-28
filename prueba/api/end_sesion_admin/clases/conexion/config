@@ -1,0 +1,9 @@
+{
+    "conexion":{
+        "server" : "localhost",
+        "user" : "usrsmalcorcon",
+        "password" : "bbddalcorcon63",
+        "database" : "smalcorcon",
+        "port": "3306"
+    }
+}

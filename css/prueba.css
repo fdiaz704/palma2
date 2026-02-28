@@ -1,6 +1,6 @@
 .cajon {
     border: 7px #6ccfc4 double;
-    height: 18em;
+    height: 22em;
 
 }
 
@@ -11,7 +11,7 @@
     background-size: contain;
     background-repeat: no-repeat;
     border: orange, solid, 5px;
-    height: 38em;
+    height: 45em;
 }
 
 .separador {
@@ -55,12 +55,94 @@
     background-color: #B71919;
 }
 
-.tdisponible{
-    background-color: rgb(109, 179, 45,0.2);
+.libre{
+    background-color: rgb(109, 179, 45,0.9);
 }
-.tocupada {
-    background-color:  rgb(152, 37, 76,0.2);
+.ocupada {
+    background-color:  rgb(152, 37, 76,0.9);
 }
-.treservada{
-    background-color:  rgb(243, 181, 107,0.2);
+.reservada{
+    background-color:  rgb(243, 181, 107,0.9);
+}
+
+#uPuerta1 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+#uPuerta2 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta3 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta4 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta5 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta6 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta7 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta8 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta9 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta10 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta11 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta12 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta13 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta14 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta15 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#uPuerta16 {
+    overflow: hidden; 
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }

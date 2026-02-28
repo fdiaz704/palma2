@@ -1,0 +1,9 @@
+{
+    "APIkey": "W7jy2WmGxf7HjAuphETe554xkxvGo6WsXMBoS8WDli",
+    "UsrAPI" : "Emisalba",
+    "psw" : "Admin0",
+    "IDloker" : "5245",
+    "IDspace" : "2",
+    "IDusrAPP" : "0000010215D",
+    "trigger" : "0"    
+    }

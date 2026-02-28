@@ -1,0 +1,5 @@
+{
+    "APIkey": "W7jy2WmGxf7HjAuphETe554xkxvGo6WsXMBoS8WDli",
+    "UsrAPI" : "Emisalba",
+    "IDusrAPP" : "0000010215D",
+    }

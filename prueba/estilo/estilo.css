@@ -1,0 +1,316 @@
+/* fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Oswald:wght@400;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-index {
+    width: 150px; 
+    margin-bottom: 20px;
+}
+
+/* Estilos fuentes */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff; 
+    color: #000000; 
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #b01c2e; 
+    margin-bottom: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #b01c2e; 
+    padding: 10px 20px;
+    color: #ffffff; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px; 
+    height: auto;
+}
+
+nav {
+    flex: 1; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start; 
+    padding-left: 15px; 
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff; 
+    font-family: 'Oswald', sans-serif;
+    padding: 0px 1px; 
+    font-size: 12px; 
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos desplegable */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; 
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-family: 'Oswald', sans-serif;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    text-decoration: underline;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.user-info span {
+    margin-right: 10px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn-logout {
+    background-color: #ffffff; 
+    color: #b01c2e;
+    border: 1px solid #b01c2e; 
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+}
+
+.btn-logout:hover {
+    background-color: #b01c2e; 
+    color: #ffffff; 
+    border: 1px solid #ffffff; 
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    color: #b01c2e; 
+}
+
+/* Estilos de login y registro */
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.login-box, .register-box {
+    background-color: #ffffff; 
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+.logo img {
+    width: 100%; 
+    max-width: 200px;
+    height: auto;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group-inline {
+    display: flex;
+    justify-content: space-between;
+}
+
+.input-group-inline .input-group {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.input-group-inline .input-group:last-child {
+    margin-right: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #4b4947; 
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Oswald', sans-serif;
+}
+
+.btn:hover {
+    background-color: #218838;
+}
+
+.login-link, .register-link {
+    margin-top: 15px;
+}
+
+.login-link a, .register-link a {
+    color: #b01c2e; 
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+}
+
+.login-link a:hover, .register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividad */
+@media (min-width: 768px) {
+    .container {
+        padding: 40px;
+    }
+
+    .login-box, .register-box {
+        padding: 40px;
+    }
+}
+
+
+/* Estilos para  la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+table td form {
+    display: flex;
+    align-items: center;
+}
+
+table td input[type="email"],
+table td input[type="password"] {
+    width: 100%;
+    padding: 5px;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+table td button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+table td button[name="eliminar"] {
+    background-color: #dc3545;
+}
+
+table td button:hover {
+    opacity: 0.8;
+}
+
+/* Estilos Footer */
+footer {
+    background-color: #b01c2e;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+.footer-logo {
+    width: 100px; 
+    height: auto; 
+}

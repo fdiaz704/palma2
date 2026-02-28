@@ -3,25 +3,57 @@
 
 //include('conexion.php');
 //Database login variables
-$dbusername = "albacete";
-$dbpassword = "H#08rpi9";
-$host = "albacete.r3smartcityvmp.com";
-$mydb = "qabx834";
+$dbusername = "palma";
+$dbpassword = "usrpalmabd99";
+$host = "localhost:3306";
+$mydb = "palma";
 
-//Connect to database
-$mysqli = new mysqli ($host, $dbusername, $dbpassword, $mydb);
-//mysqli_select_db($mysqli,$mydb) or die
-//("Database selection error");
+$conn = mysqli_connect($host, $dbusername, $dbpassword, $mydb);
+if (!$conn) {
+    die("Conexión fallida: " . mysqli_connect_error());
+}
 
+$sql = "SELECT pla_status, IFNULL(pla_usuario, 'Sin usuario') as pla_usuario, pla_puerta_st FROM PLAZAS WHERE pla_apbid=5";
+//echo "Consulta: " . $sql . "<br>";
+$resultado = mysqli_query($conn, $sql);
+//echo "Filas afectadas: " . mysqli_affected_rows($conn) . "<br>";
 
+$plazas = array();
 
+while ($fila = mysqli_fetch_assoc($resultado)) {
+   // print_r($fila);
+    $plaza = array();
+    switch($fila['pla_status']) {
+        case 0:
+            $plaza['estado'] = 'libre';
+            break;
+        case 1:
+            $plaza['estado'] = 'reservada';
+            break;
+        case 2:
+            $plaza['estado'] = 'ocupada';
+            break;
+        default:
+            $plaza['estado'] = '';
+    }
+    switch($fila['pla_puerta_st']) {
+        case 0:
+            $plaza['puerta'] = 'cerrada';
+            break;
+        case 1:
+            $plaza['puerta'] = 'abierta';
+            break;
+        default:
+            $plaza['puerta'] = '';
+    }
+    $plaza['usuario'] = $fila['pla_usuario'];
+    $plazas[] = $plaza;
+}
 
+$json = json_encode($plazas);
 
-$query = "SELECT pla_status, pla_usuario, pla_puerta_st FROM PLAZAS WHERE pla_apbid=75";
-$result = filterRecord($query, $mysqli);
-
-
-
+echo $json;
+/*
 $apbis = array();
 
     
@@ -51,4 +83,6 @@ $apbis = array();
 
 		return $filter_result;
 
-	}
+	}*/
+
+    ?>

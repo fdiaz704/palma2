@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel LED</title>
+    <style>
+        /* Aqui el css para que sea mas comodo de cambiar */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black; /* El color de fondo lo he puesto negro porque creo que interesa */
+            height: 100vh;
+        }
+
+        .led-panel {
+            width: 128px;
+            height: 32px;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .text {
+            color: #00FF00; /* Color tipico  */
+            font-family: 'Courier New', Courier, monospace; /* la fuente esta es de las mas sencillas */
+            font-size: 12px; /* tamaño de la letra */
+            white-space: nowrap;
+        }
+
+        /* Por si el texto no cabe lo scroleamos */
+        .scrolling {
+            animation: scroll-text 5s linear infinite;
+        }
+
+        @keyframes scroll-text {
+            0% {
+                transform: translateX(100%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="led-panel">
+        <div class="text scrolling">¡Hola, este es un mensaje en tu panel LED!</div>
+    </div>
+</body>
+</html>

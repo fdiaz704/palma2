@@ -1,5 +1,7 @@
 <?php
 
+include("parameters.php");
+
     $query = "SELECT * FROM APARCABICIS";
 	$result = filterRecord($query);
 
